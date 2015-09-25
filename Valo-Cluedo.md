@@ -13,6 +13,17 @@ Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débor
 * **Le logiciel**. Il s'agit d'un code source qui n'a fait l'objet d'aucune publication scientifique. Il est hébergé sur un serveur externe au **Laboratoire**. L'**Auteur** en est le seul contributeur. Son développement n'a fait l'objet d'aucune concertation officielle avec les équipes du **Laboratoire**, ni d'aucun séminaire ou communication interne au **Laboratoire**. En essence, le **Logiciel** a pour vocation de demeurer un logiciel libre (au sens de la Free Software Fondation), gratuit, pour lequel toute monétisation est exclue (y compris en tant que service, binaire, code source, algorithme ou oeuvre quelconque de l'esprit). 
 
 
-Votre mission est d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
+Supposons que le **Logiciel** fasse l'objet d'une licence libre de type GPL (=CeCILL-A) sous propriété du **Laboratoire**. Votre mission est alors d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
 
-> Q1. 
+> Q1. L'**Entreprise** peut-elle utiliser le **Logiciel** dans son cycle de production sans contrepartie financière tant que celui-ci n'est pas redistribué dans ses produits commerciaux ?
+
+> Q2. Dans le cas où l'**Entreprise** tire un avantage commercial de l'utilisation du **Logiciel**, cet avantage se traduit-il en avantage concurrentiel vis-à-vis de ses concurrents, étant entendu que le **Logiciel** est libre donc accessible dans une forme identique à toutes les sociétés concurrentes ?
+
+> Q3. Une licence libre de type CeCILL ne s'applique qu'à ses co-contractants. Elle n'oblige ni le **Laboratoire** ni l'**Entreprise** à rendre le logiciel librement utilisable par _tous_. Comment prévenir l'établissement d'une relation d'exclusivité entre le **Laboratoire** et _cette_ **Entreprise** ? entre l'**Entreprise** et ses clients ?
+
+> Q4. Si l'on remplace l'**Entreprise** par une association à but non-lucratif, en quoi la situation est-elle différente ? Notamment le **Laboratoire** peut-il s'opposer à la libre utilisation et redistribution du **Logiciel** libre en objectant la propriété intellectuelle des algorithmes qu'il contient (étant entendu que ces algorithmes n'ont aucun lien avec les activités du **Laboratoire**).
+
+> Q5. L'**Auteur** a signé une clause de non-concurrence. Quelles preuves permettent d'établir formellement que l'utilisation libre du **Logiciel** viole ou non cette clause ?
+
+> Q6. Dans un contrat de travail standard, la clause de non-concurrence doit légalement prévoir une indemnisation du salarié[_[1]_](https://www.service-public.fr/particuliers/vosdroits/F1910). Ceci s'applique-t-il au contrat doctoral ?
+

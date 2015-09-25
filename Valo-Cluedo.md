@@ -25,5 +25,5 @@ Supposons que le **Logiciel** fasse l'objet d'une licence libre de type GPL (=Ce
 
 > Q5. L'**Auteur** a signé une clause de non-concurrence. Quelles preuves permettent d'établir formellement que l'utilisation libre du **Logiciel** viole ou non cette clause ?
 
-> Q6. Dans un contrat de travail standard, la clause de non-concurrence doit légalement prévoir une indemnisation du salarié[_[1]_](https://www.service-public.fr/particuliers/vosdroits/F1910). Ceci s'applique-t-il au contrat doctoral ?
+> Q6. Dans un contrat de travail standard, la clause de non-concurrence doit légalement prévoir une indemnisation du salarié[<sub>_[1]_</sub>](https://www.service-public.fr/particuliers/vosdroits/F1910). Ceci s'applique-t-il au contrat doctoral ?
 

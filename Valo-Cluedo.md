@@ -16,6 +16,7 @@ Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débor
 Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](https://en.wikipedia.org/wiki/GNU_General_Public_License) (=[CeCILL](http://www.cecill.info/licences.en.html)) sous propriété du **Laboratoire**. Votre mission est alors d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
 
 > Q1. L'**Entreprise** peut-elle utiliser le **Logiciel** dans son cycle de production sans contrepartie financière tant que celui-ci n'est pas redistribué dans ses produits commerciaux ?
+[Proposer une réponse](https://github.com/jeromefellus/valo-cluedo/issues/1)
 
 > Q2. Dans le cas où l'**Entreprise** tire un avantage commercial de l'utilisation du **Logiciel**, cet avantage se traduit-il en avantage concurrentiel vis-à-vis de ses concurrents, étant entendu que le **Logiciel** est libre donc accessible dans une forme identique à toutes les sociétés concurrentes ?
 
@@ -30,4 +31,3 @@ Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](ht
 > Q7. Dans le laboratoire, l'**Auteur** était soumis à une clause d'exclusivité, stipulant que tout logiciel développé dans le cadre de son contrat appartient au **Laboratoire**. Dans le cas où le **Logiciel** a été développé sur le temps libre de l'**Auteur** dans le cadre d'une association loi 1901, le **Logiciel** appartient-il au laboratoire ? Le laboratoire peut-il alors s'opposer à l'application d'une licence libre au **Logiciel** ? Le départ de l'**Auteur** du **Laboratoire** entraîne-t-il immédiatement l'interdiction de poursuivre le développement du **Logiciel** dans le nouveau contexte ?
 
 > Q8. Si le **Logiciel** utilise un algorithme ou une méthode qui a fait l'objet de publications scientifiques, le **Laboratoire** peut-il exiger une contrepartie financière au titre de son intégration dans **Logiciel** ? Dans le cas ou la publication originale de la méthode en question n'a aucun auteur affilié au **Laboratoire**, ce dernier peut-il exiger une contrepartie financière au titre de l'expertise acquise sur l'usage et le paramétrage de la méthode par l'**Auteur** ? La situation est-elle la même lorsque l'**Auteur** a été en contact avec des améliorations non publiées de cette méthode ?
-

@@ -15,4 +15,4 @@ Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débor
 
 Votre mission est d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
 
-| Q1. 
+> Q1. 

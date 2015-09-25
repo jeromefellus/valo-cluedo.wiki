@@ -23,17 +23,39 @@ Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](ht
 > Q1. L'**Entreprise** peut-elle utiliser le **Logiciel** dans son cycle de production sans contrepartie financière tant que celui-ci n'est pas redistribué dans ses produits commerciaux ?
 
 [<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/1)
+<p></p>
 
 > Q2. Dans le cas où l'**Entreprise** tire un avantage commercial de l'utilisation du **Logiciel**, cet avantage se traduit-il en avantage concurrentiel vis-à-vis de ses concurrents, étant entendu que le **Logiciel** est libre donc accessible dans une forme identique à toutes les sociétés concurrentes ?
 
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/2)
+<p></p>
+
 > Q3. Une licence libre de type [CeCILL](http://www.cecill.info/licences.en.html) ne s'applique qu'à ses co-contractants. Elle n'oblige ni le **Laboratoire** ni l'**Entreprise** à rendre le logiciel librement utilisable par _tous_. Comment prévenir l'établissement d'une relation d'exclusivité entre le **Laboratoire** et _cette_ **Entreprise** ? entre l'**Entreprise** et ses clients ?
+
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/3)
+<p></p>
 
 > Q4. Si l'on remplace l'**Entreprise** par une association à but non-lucratif, en quoi la situation est-elle différente ? Notamment le **Laboratoire** peut-il s'opposer à la libre utilisation et redistribution du **Logiciel** libre en objectant la propriété intellectuelle des algorithmes qu'il contient (étant entendu que ces algorithmes n'ont aucun lien avec les activités du **Laboratoire**).
 
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/4)
+<p></p>
+
 > Q5. L'**Auteur** a signé une clause de non-concurrence. Quelles preuves permettent d'établir formellement que l'utilisation libre du **Logiciel** viole ou non cette clause ?
+
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/5)
+<p></p>
 
 > Q6. Dans un contrat de travail standard, la clause de non-concurrence doit légalement prévoir une indemnisation du salarié[<sup>_[1]_</sup>](https://www.service-public.fr/particuliers/vosdroits/F1910). Ceci s'applique-t-il au contrat doctoral ?
 
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/6)
+<p></p>
+
 > Q7. Dans le laboratoire, l'**Auteur** était soumis à une clause d'exclusivité, stipulant que tout logiciel développé dans le cadre de son contrat appartient au **Laboratoire**. Dans le cas où le **Logiciel** a été développé sur le temps libre de l'**Auteur** dans le cadre d'une association loi 1901, le **Logiciel** appartient-il au laboratoire ? Le laboratoire peut-il alors s'opposer à l'application d'une licence libre au **Logiciel** ? Le départ de l'**Auteur** du **Laboratoire** entraîne-t-il immédiatement l'interdiction de poursuivre le développement du **Logiciel** dans le nouveau contexte ?
 
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/7)
+<p></p>
+
 > Q8. Si le **Logiciel** utilise un algorithme ou une méthode qui a fait l'objet de publications scientifiques, le **Laboratoire** peut-il exiger une contrepartie financière au titre de son intégration dans **Logiciel** ? Dans le cas ou la publication originale de la méthode en question n'a aucun auteur affilié au **Laboratoire**, ce dernier peut-il exiger une contrepartie financière au titre de l'expertise acquise sur l'usage et le paramétrage de la méthode par l'**Auteur** ? La situation est-elle la même lorsque l'**Auteur** a été en contact avec des améliorations non publiées de cette méthode ?
+
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/8)
+<p></p>

@@ -15,9 +15,14 @@ Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débor
 
 Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](https://en.wikipedia.org/wiki/GNU_General_Public_License) (=[CeCILL](http://www.cecill.info/licences.en.html)) sous propriété du **Laboratoire**. Votre mission est alors d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
 
+
+
+***
+
+
 > Q1. L'**Entreprise** peut-elle utiliser le **Logiciel** dans son cycle de production sans contrepartie financière tant que celui-ci n'est pas redistribué dans ses produits commerciaux ?
 
-[Proposer une réponse](https://github.com/jeromefellus/valo-cluedo/issues/1)
+[<p align=right>Proposer une réponse</p>](https://github.com/jeromefellus/valo-cluedo/issues/1)
 
 > Q2. Dans le cas où l'**Entreprise** tire un avantage commercial de l'utilisation du **Logiciel**, cet avantage se traduit-il en avantage concurrentiel vis-à-vis de ses concurrents, étant entendu que le **Logiciel** est libre donc accessible dans une forme identique à toutes les sociétés concurrentes ?
 

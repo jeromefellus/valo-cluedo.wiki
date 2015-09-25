@@ -3,7 +3,7 @@
 
 ## But du jeu
 
-Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débordantes, travaille dans un **Laboratoire** de recherche publique (CNRS). Bientôt, il va rejoindre une **Entreprise** privée en tant que salarié, qui a décidé d'exploiter ses créations pour en tirer un profit. La guerre de la propriété intellectuelle éclate alors ; le camp de la rente affronte celui du rançonnement dans un magistral feu d'artifice d'ignorance juridique. Pendant ce temps, l'**Auteur** cherche à comprendre. Votre mission est de l'aider à répondre à 10 questions, afin qu'à l'avenir, tout ceci se passe dans le respect mutuel de chacun. 
+Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débordantes, travaille dans un **Laboratoire** de recherche publique (CNRS). Bientôt, il va rejoindre une **Entreprise** privée en tant que salarié, qui a décidé d'exploiter ses créations pour en tirer un profit. La guerre de la propriété intellectuelle éclate alors ; le camp de la rente affronte celui du rançonnement dans un magistral feu d'artifice d'ignorance juridique. Pendant ce temps, l'**Auteur** cherche à comprendre. Votre mission est de l'aider à répondre à 8 questions, afin qu'à l'avenir, tout ceci se passe dans le respect mutuel de chacun. 
 
 ## Les personnages
 
@@ -13,7 +13,7 @@ Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débor
 * **Le logiciel**. Il s'agit d'un code source qui n'a fait l'objet d'aucune publication scientifique. Il est hébergé sur un serveur externe au **Laboratoire**. L'**Auteur** en est le seul contributeur. Son développement n'a fait l'objet d'aucune concertation officielle avec les équipes du **Laboratoire**, ni d'aucun séminaire ou communication interne au **Laboratoire**. En essence, le **Logiciel** a pour vocation de demeurer un logiciel libre (au sens de la [Free Software Fondation](https://www.fsf.org/fr)), gratuit, pour lequel toute monétisation est exclue (y compris en tant que service, binaire, code source, algorithme ou oeuvre quelconque de l'esprit). 
 
 
-Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](https://en.wikipedia.org/wiki/GNU_General_Public_License) (=[CeCILL](http://www.cecill.info/licences.en.html)) sous propriété du **Laboratoire**. Votre mission est alors d'aider l'**Auteur** à répondre sans ambiguïté aux 10 questions suivantes : 
+Supposons que le **Logiciel** fasse l'objet d'une licence libre de type [GPL](https://en.wikipedia.org/wiki/GNU_General_Public_License) (=[CeCILL](http://www.cecill.info/licences.en.html)) sous propriété du **Laboratoire**. Votre mission est alors d'aider l'**Auteur** à répondre sans ambiguïté aux 8 questions suivantes : 
 
 
 

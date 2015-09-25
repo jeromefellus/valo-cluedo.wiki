@@ -3,7 +3,7 @@
 
 ## But du jeu
 
-Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débordantes, travaille dans un **Laboratoire** de recherche publique (CNRS). Bientôt, il va rejoindre une **Entreprise** privée en tant que salarié, qui a décidé d'exploiter ses créations pour en tirer un profit. La guerre de la propriété intellectuelle éclate alors ; le camp de la rente affronte celui du rançonnement dans un magistral feu d'artifice d'ignorance. Pendant ce temps, l'**Auteur** cherche à comprendre. Votre mission est de l'aider à répondre à 10 questions, afin qu'à l'avenir, tout ceci se passe dans le respect mutuel de chacun. 
+Le ver est dans le fruit ! L'**Auteur**, un jeune doctorant aux ambitions débordantes, travaille dans un **Laboratoire** de recherche publique (CNRS). Bientôt, il va rejoindre une **Entreprise** privée en tant que salarié, qui a décidé d'exploiter ses créations pour en tirer un profit. La guerre de la propriété intellectuelle éclate alors ; le camp de la rente affronte celui du rançonnement dans un magistral feu d'artifice d'ignorance juridique. Pendant ce temps, l'**Auteur** cherche à comprendre. Votre mission est de l'aider à répondre à 10 questions, afin qu'à l'avenir, tout ceci se passe dans le respect mutuel de chacun. 
 
 ## Les personnages
 

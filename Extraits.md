@@ -9,6 +9,12 @@ compatibles, et les licences libres ne peuvent être qualifiées de contrats d�
 
 ###### Oeuvre à auteur unique _vs_ oeuvre collective
 
+1. Auteur unique (une seul personne physique) : "si cet auteur l’a créé dans le cadre de ses fonctions professionnelles [...], la titularité de l’employeur ne concerne
+que les droits patrimoniaux. Or, une licence libre entraîne entre autres droits la cession du
+droit d’adapter ou de modifier le logiciel, dont l’exercice, en vertu de son droit moral au
+respect de l’œuvre 118 , est soumis à une autorisation de l’auteur initial. Ainsi ce dernier devra-
+t-il tout de même prendre part d’une façon ou d’une autre au contrat de licence.", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.19
+
 2. "Dans le cas où l’élaboration du logiciel a nécessité le concours de plusieurs personnes de
 façon non individualisable, ou individualisable mais dans une inspiration commune, alors il
 sera soumis au régime de l’œuvre de collaboration 120 en vertu duquel l’unanimité des
@@ -16,7 +22,7 @@ coauteurs est nécessaire à la conclusion des actes d’exploitation de l’œu
 licence devra alors être constitué de l’ensemble des coauteurs du logiciel, sur lequel ils ont
 des droits indivis. Cependant, en cas d’apports individualisables, le Code offre aux
 créateurs de ces apports la qualité d’auteur sur ceux-ci et leur permet de les exploiter
-individuellement si cela ne nuit pas à la carrière de l’œuvre globale", , G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.20
+individuellement si cela ne nuit pas à la carrière de l’œuvre globale." , G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.20
 
 3. "Dans le cas où le logiciel est « créé sur l’initiative d’une personne physique ou morale qui
 l’édite, la publie et la divulgue sous sa direction et son nom, et dans laquelle la contribution

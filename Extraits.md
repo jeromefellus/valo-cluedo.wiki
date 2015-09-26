@@ -30,4 +30,15 @@ personnelle des divers auteurs participant à son élaboration se fond dans l’
 duquel elle est conçue sans qu’il soit possible d’attribuer à chacun d’eux un droit distinct sur
 l’ensemble réalisé », il répondra alors à la qualification d’œuvre collective et le donneur de
 licence sera le titulaire des droits, à savoir le coordinateur sous le nom duquel le logiciel à été
-divulgué", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.18
+divulgué", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.20
+
+
+####### Accord de l'auteur requis lors de la distribution
+
+"Le droit de modification [...] fait parti des droits concédés au licencié
+par le donneur de licence en vertu de la GNU GPL ou de la CeCILL. Mais contrairement aux
+autres droits concédés qui sont de nature exclusivement patrimoniale, l’exercice du droit de
+modification suppose le respect du droit moral de l’auteur au respect de son œuvre. Bien que
+les droits moraux ne soient pas cessibles, le droit de modification peut être transmis à un
+cocontractant de part sa nature mixte, mais suppose pour cela l’obtention d’une autorisation
+de l’auteur.", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.34

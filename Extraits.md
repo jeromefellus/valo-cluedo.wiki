@@ -52,3 +52,16 @@ GNU GPL à l’accord de l’auteur tiers au contrat.", GNU GPL., Art. 2 al. 4
 public, s’oppose à ce que l’auteur abandonne au cessionnaire, de façon préalable et
 générale, l’appréciation exclusive des utilisation, diffusion, adaptation, retrait, adjonction et
 changement auxquels il plairait à ce dernier de procéder", Cass. 1 ère civ., 28 janvier 2003, CCE, mars 2003, comm. n° 21.
+
+
+###### Charte de thèse et propriété intellectuelle
+
+"Notre recommandation : Le fait d’insérer, dans la charte des thèses, un article
+relatif à la cession des droits de propriété industrielle sur les inventions réalisées
+par des doctorants, pouvant être aisément contesté pour manque de base légale et
+traitant d’une exception qui ne devrait être prévue que par la loi, notre
+recommandation est de s’abstenir de telles dispositions.
+En revanche, il peut être intéressant d’y indiquer la politique de l’établissement
+en cette matière afin de sensibiliser les doctorants à la problématique des droits de
+propriété industrielle et de leur titularité.", [_Rapport PITE II, Propriété Intellectuelle des
+Travaux des Etudiants_](http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_rapport_pite_2_p27-56.pdf), réseau C.U.R.I.E., 2007, p.31.

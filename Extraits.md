@@ -42,3 +42,8 @@ modification suppose le respect du droit moral de l’auteur au respect de son �
 les droits moraux ne soient pas cessibles, le droit de modification peut être transmis à un
 cocontractant de part sa nature mixte, mais suppose pour cela l’obtention d’une autorisation
 de l’auteur.", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.34
+
+ "si Vous distribuez ces mêmes éléments comme partie d'un ensemble
+cohérent dont le reste est basé sur un Programme soumis à la Licence, ils lui sont également soumis, et la Licence s'étend ainsi à l'ensemble du produit, quel qu'en soit l'auteur ». – Mais comme en matière de droit de
+modification, on ne peut valider un tel article que comme soumettant l’exercice du droit de distribution sous
+GNU GPL à l’accord de l’auteur tiers au contrat.", GNU GPL., Art. 2 al. 4 

@@ -4,3 +4,24 @@
 licencié d’une licence libre n’est soumis à aucune obligation de la sorte, et ne sera pas
 sanctionné en cas de non-diffusion du logiciel en sa possession. Les régimes ne sont donc pas
 compatibles, et les licences libres ne peuvent être qualifiées de contrats d’édition", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.18
+
+
+
+###### Oeuvre à auteur unique _vs_ oeuvre collective
+
+2. "Dans le cas où l’élaboration du logiciel a nécessité le concours de plusieurs personnes de
+façon non individualisable, ou individualisable mais dans une inspiration commune, alors il
+sera soumis au régime de l’œuvre de collaboration 120 en vertu duquel l’unanimité des
+coauteurs est nécessaire à la conclusion des actes d’exploitation de l’œuvre. Le donneur de
+licence devra alors être constitué de l’ensemble des coauteurs du logiciel, sur lequel ils ont
+des droits indivis. Cependant, en cas d’apports individualisables, le Code offre aux
+créateurs de ces apports la qualité d’auteur sur ceux-ci et leur permet de les exploiter
+individuellement si cela ne nuit pas à la carrière de l’œuvre globale", , G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.20
+
+3. "Dans le cas où le logiciel est « créé sur l’initiative d’une personne physique ou morale qui
+l’édite, la publie et la divulgue sous sa direction et son nom, et dans laquelle la contribution
+personnelle des divers auteurs participant à son élaboration se fond dans l’ensemble en vue
+duquel elle est conçue sans qu’il soit possible d’attribuer à chacun d’eux un droit distinct sur
+l’ensemble réalisé 124 », il répondra alors à la qualification d’œuvre collective et le donneur de
+licence sera le titulaire des droits, à savoir le coordinateur sous le nom duquel le logiciel à été
+divulgué 125", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.18

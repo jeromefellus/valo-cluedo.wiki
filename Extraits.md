@@ -47,3 +47,8 @@ de l’auteur.", G.Jocquel, [_Les licences libres en droit français_](http://ju
 cohérent dont le reste est basé sur un Programme soumis à la Licence, ils lui sont également soumis, et la Licence s'étend ainsi à l'ensemble du produit, quel qu'en soit l'auteur ». – Mais comme en matière de droit de
 modification, on ne peut valider un tel article que comme soumettant l’exercice du droit de distribution sous
 GNU GPL à l’accord de l’auteur tiers au contrat.", GNU GPL., Art. 2 al. 4 
+
+"L’inaliénabilité du droit au respect de l’œuvre, principe d’ordre
+public, s’oppose à ce que l’auteur abandonne au cessionnaire, de façon préalable et
+générale, l’appréciation exclusive des utilisation, diffusion, adaptation, retrait, adjonction et
+changement auxquels il plairait à ce dernier de procéder", Cass. 1 ère civ., 28 janvier 2003, CCE, mars 2003, comm. n° 21.

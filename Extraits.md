@@ -65,3 +65,16 @@ En revanche, il peut être intéressant d’y indiquer la politique de l’étab
 en cette matière afin de sensibiliser les doctorants à la problématique des droits de
 propriété industrielle et de leur titularité.", [_Rapport PITE II, Propriété Intellectuelle des
 Travaux des Etudiants_](http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_rapport_pite_2_p27-56.pdf), réseau C.U.R.I.E., 2007, p.31.
+
+"il est constant selon la jurisprudence que toute charte des thèses ne peut
+avoir pour objet ou pour effet d’établir une relation de nature contractuelle entre les
+signataires et qu’en conséquence, toute disposition automatique de cession des droits du
+doctorant à l’établissement y incluse pourrait être contestée.
+Cette analyse s’accorde avec la jurisprudence Puech précitée selon laquelle toute exception à la
+paternité d’une invention ne peut relever que de la loi.", [_Rapport PITE II, Propriété Intellectuelle des
+Travaux des Etudiants_](http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_rapport_pite_2_p27-56.pdf), réseau C.U.R.I.E., 2007, p.31.
+
+"il n’est pas possible de régler définitivement les questions de propriété intellectuelle dans
+les actes administratifs évoqués ci-dessus. Il est tout au plus possible d’insérer une clause à
+caractère informatif dans la charte des thèses.", [_Rapport PITE II, Propriété Intellectuelle des
+Travaux des Etudiants_](http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_rapport_pite_2_p27-56.pdf), réseau C.U.R.I.E., 2007, p.32.

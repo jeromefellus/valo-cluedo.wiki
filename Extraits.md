@@ -33,7 +33,7 @@ licence sera le titulaire des droits, à savoir le coordinateur sous le nom duqu
 divulgué", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.20
 
 
-####### Accord de l'auteur requis lors de la distribution
+###### Accord de l'auteur requis lors de la distribution
 
 "Le droit de modification [...] fait parti des droits concédés au licencié
 par le donneur de licence en vertu de la GNU GPL ou de la CeCILL. Mais contrairement aux

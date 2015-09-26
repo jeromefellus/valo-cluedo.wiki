@@ -12,12 +12,12 @@ compatibles, et les licences libres ne peuvent être qualifiées de contrats d�
 1. Auteur unique (une seul personne physique) : "si cet auteur l’a créé dans le cadre de ses fonctions professionnelles [...], la titularité de l’employeur ne concerne
 que les droits patrimoniaux. Or, une licence libre entraîne entre autres droits la cession du
 droit d’adapter ou de modifier le logiciel, dont l’exercice, en vertu de son droit moral au
-respect de l’œuvre 118 , est soumis à une autorisation de l’auteur initial. Ainsi ce dernier devra-
+respect de l’œuvre, est soumis à une autorisation de l’auteur initial. Ainsi ce dernier devra-
 t-il tout de même prendre part d’une façon ou d’une autre au contrat de licence.", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.19
 
 2. "Dans le cas où l’élaboration du logiciel a nécessité le concours de plusieurs personnes de
 façon non individualisable, ou individualisable mais dans une inspiration commune, alors il
-sera soumis au régime de l’œuvre de collaboration 120 en vertu duquel l’unanimité des
+sera soumis au régime de l’œuvre de collaboration en vertu duquel l’unanimité des
 coauteurs est nécessaire à la conclusion des actes d’exploitation de l’œuvre. Le donneur de
 licence devra alors être constitué de l’ensemble des coauteurs du logiciel, sur lequel ils ont
 des droits indivis. Cependant, en cas d’apports individualisables, le Code offre aux
@@ -28,6 +28,6 @@ individuellement si cela ne nuit pas à la carrière de l’œuvre globale." , G
 l’édite, la publie et la divulgue sous sa direction et son nom, et dans laquelle la contribution
 personnelle des divers auteurs participant à son élaboration se fond dans l’ensemble en vue
 duquel elle est conçue sans qu’il soit possible d’attribuer à chacun d’eux un droit distinct sur
-l’ensemble réalisé 124 », il répondra alors à la qualification d’œuvre collective et le donneur de
+l’ensemble réalisé », il répondra alors à la qualification d’œuvre collective et le donneur de
 licence sera le titulaire des droits, à savoir le coordinateur sous le nom duquel le logiciel à été
-divulgué 125", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.18
+divulgué", G.Jocquel, [_Les licences libres en droit français_](http://juriscom.net/wp-content/documents/log20041222.pdf), p.18

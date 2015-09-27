@@ -79,6 +79,9 @@ les actes administratifs évoqués ci-dessus. Il est tout au plus possible d’i
 caractère informatif dans la charte des thèses.", [_Rapport PITE II, Propriété Intellectuelle des
 Travaux des Etudiants_](http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_rapport_pite_2_p27-56.pdf), réseau C.U.R.I.E., 2007, p.32.
 
+[Annexe] http://www.loyerabello.fr/wp-content/uploads/2014/03/juin_2007_partie_iii__annexe_3.pdf
+
 ###### Agents publiques et intéressement 
 
 Code de la Propriété Intellectuelle, R611-*,[Sous-section 2 : Les inventions des fonctionnaires et des agents publics](http://www.legifrance.gouv.fr/affichCode.do;jsessionid=76D1D36DE4B7C34BE841ADD296CD28CB.tpdila11v_3?idSectionTA=LEGISCTA000006191153&cidTexte=LEGITEXT000006069414&dateTexte=20150927)
+
